@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" fill="#050505"/>
+  <path d="M32 4 L56 14 L56 32 C56 46 46 56 32 60 C18 56 8 46 8 32 L8 14 Z" 
+        fill="none" stroke="#fcee0a" stroke-width="3"/>
+  <path d="M32 10 L50 18 L50 32 C50 43 42 51 32 54 C22 51 14 43 14 32 L14 18 Z" 
+        fill="rgba(0, 240, 255, 0.15)" stroke="#00f0ff" stroke-width="1.5"/>
+  <line x1="14" y1="32" x2="50" y2="32" stroke="#ff003c" stroke-width="2" opacity="0.8">
+    <animate attributeName="y1" values="18;46;18" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="y2" values="18;46;18" dur="2s" repeatCount="indefinite"/>
+  </line>
+  <circle cx="32" cy="32" r="6" fill="#fcee0a"/>
+  <circle cx="32" cy="32" r="3" fill="#050505"/>
+  <rect x="10" y="10" width="4" height="4" fill="#00f0ff"/>
+  <rect x="50" y="10" width="4" height="4" fill="#00f0ff"/>
+  <rect x="10" y="50" width="4" height="4" fill="#00f0ff"/>
+  <rect x="50" y="50" width="4" height="4" fill="#00f0ff"/>
+</svg>

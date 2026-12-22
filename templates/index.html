@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TI_ANALYZER // v2.0.77</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="{{ url_for('static', filename='images/favicon.svg') }}">
+    <link rel="alternate icon" href="{{ url_for('static', filename='images/favicon.svg') }}">
+    
+    <!-- Шрифты -->
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@400;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    
+    <!-- Стили -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>TI_ANALYZER</h1>
+            <p>// THREAT INTELLIGENCE SCANNING PROTOCOL v2.0.77</p>
+        </div>
+        
+        <div class="card">
+            <div class="input-group">
+                <label for="indicator">> ВВЕДИТЕ ЦЕЛЬ ДЛЯ СКАНИРОВАНИЯ:</label>
+                <input type="text" id="indicator" placeholder="SHA-256 | SHA-1 | MD5 | ДОМЕН | IP" autocomplete="off">
+            </div>
+            <button class="btn-cyber" onclick="analyzeIndicator()" id="analyzeBtn">ИНИЦИАЛИЗИРОВАТЬ СКАНИРОВАНИЕ</button>
+        </div>
+        
+        <div id="loading" class="loading-text" style="display: none;">
+            [ ПОДКЛЮЧЕНИЕ К БАЗАМ ДАННЫХ... ]
+        </div>
+        
+        <div id="results" class="result-container"></div>
+    </div>
+    
+    <!-- Скрипт -->
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
